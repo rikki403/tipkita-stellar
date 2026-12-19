@@ -1,0 +1,26 @@
+{
+  "name": "tipkita-stellar",
+  "version": "1.0.0",
+  "description": "TipKita — Indonesian creator & UMKM tip jar + payment link on Stellar testnet",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "seed:demo": "node scripts/seed-demo.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  },
+  "type": "module"
+}

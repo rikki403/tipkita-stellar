@@ -1,0 +1,62 @@
+{
+  "network": "Stellar testnet",
+  "demoCreator": "GDBGS3BYHMJSYMSIF2KW7SXL4QCOKSWK4OW2L3E3J35I2DUC4GQ7DQGJ",
+  "seededAt": "2026-12-19T13:14:59.942Z",
+  "tips": [
+    {
+      "from": "GAKBGCFJJ6FBDFOGI3YX4OB6OJKQAH3CJ5ETPFCBAXRQMBCOIKWZPTTO",
+      "amount": "25",
+      "memo": "Raka: THR-nya mantap!",
+      "txHash": "740bc4ac077c15a7748f44f44da79d56aded8e2e26aecd7aa2c577d4b25ed210",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/740bc4ac077c15a7748f44f44da79d56aded8e2e26aecd7aa2c577d4b25ed210"
+    },
+    {
+      "from": "GCXB73GNUMFCCKPPDRTQBD3GJXURDYWCLZHY6JVBBGK5TQ7GPQFPMJE3",
+      "amount": "50",
+      "memo": "Sari: gas terus broh",
+      "txHash": "3aa33819d050707a8b29aa4946d236929f34463a76e221737af026b7996b8b21",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/3aa33819d050707a8b29aa4946d236929f34463a76e221737af026b7996b8b21"
+    },
+    {
+      "from": "GBX3IEIYVQ3KZHAYOR32OLC4YDFYIQSOZ2JHTDECLRDDKCIVGVQDKLVZ",
+      "amount": "10",
+      "memo": "Andi: bengkel lucu bgt",
+      "txHash": "65877a80a4f40d139fe1d508b7c1581826a52ba0c656fc0dfb8a2cbe1d71de76",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/65877a80a4f40d139fe1d508b7c1581826a52ba0c656fc0dfb8a2cbe1d71de76"
+    },
+    {
+      "from": "GDUA4WIJJRB4BYYD4TIOX2GONIXYKSANQBAAAELB3N3ACGHHIPYQ6M3K",
+      "amount": "100",
+      "memo": "Wawan: ditunggu eps baru",
+      "txHash": "43b9bf72e7ac302a323fb62da012646c9ec2672b0cd6babcd7b40309a6e2332e",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/43b9bf72e7ac302a323fb62da012646c9ec2672b0cd6babcd7b40309a6e2332e"
+    },
+    {
+      "from": "GBZAHYXXATKSZ2WJH6QYEGIGB35SQAQE66VTNZ3VX2MA6ETTZ3PN42TB",
+      "amount": "5",
+      "memo": "Ratna: hooknya dapet!",
+      "txHash": "c7b62d2ef5c8cb842dccd7e5943e6a9a9b9340771c64caa434304526b993e058",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/c7b62d2ef5c8cb842dccd7e5943e6a9a9b9340771c64caa434304526b993e058"
+    },
+    {
+      "from": "(seed supporter)",
+      "amount": "15",
+      "memo": "Bima: animasinya keren",
+      "txHash": "11d91d999a0f26a2b7f188bb725caf68fe7f9dcea0eca77a5c04826dfb6efce5",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/11d91d999a0f26a2b7f188bb725caf68fe7f9dcea0eca77a5c04826dfb6efce5"
+    },
+    {
+      "from": "(seed supporter)",
+      "amount": "30",
+      "memo": "Dewi: semangat terus ya",
+      "txHash": "b2e3a730f82dee2982a7e76c4223f49c97023f3118a25294dce9b7e0e42c4838",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/b2e3a730f82dee2982a7e76c4223f49c97023f3118a25294dce9b7e0e42c4838"
+    }
+  ],
+  "browserQaTips": [
+    "d4b3a9b5c0cb696b4c9ed6f9fd6ad019d297a8a81c597b4f11c9c8cbaaeb898b",
+    "3815fef09570185d0070b1ccc0d25e363fde44e8ee5fb7beb86d9218961e0fb5",
+    "5a835995a94c8bd90156523d6f3f1703793ec4d715a1bd699fa5aea5732cbb60",
+    "cdda106810010eed947470c7aa730073dcd5c3ae1809871d3a3a3377f5888104"
+  ]
+}
