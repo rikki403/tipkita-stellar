@@ -45,8 +45,8 @@ Tidak perlu environment variable atau API key. Aplikasi berbicara langsung ke:
 
 ## Arsitektur
 
-Situs statis (Vite + vanilla JS) yang di-deploy ke GitHub Pages lewat GitHub
-Actions. Semua logika Stellar memakai SDK resmi
+Situs statis (Vite + vanilla JS) yang di-deploy ke GitHub Pages dari branch
+`gh-pages` (hasil `npm run build`). Semua logika Stellar memakai SDK resmi
 [`@stellar/stellar-sdk`](https://www.npmjs.com/package/@stellar/stellar-sdk):
 
 1. `Keypair.random()` membuat akun pendukung sementara di browser.
